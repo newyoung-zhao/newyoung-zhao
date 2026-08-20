@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋 Young</h1>
+<h1 align="center">Hi 👋 I'm Young</h1>
 
 <p align="center">
   <b>M.S. Candidate · LLM Post-Training &amp; Agents</b><br>
