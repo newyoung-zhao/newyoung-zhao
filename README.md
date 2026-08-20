@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋 I'm Xinyang Zhao (赵昕洋)</h1>
+<h1 align="center">Hi 👋 I'm Xinyang Zhao</h1>
 
 <p align="center">
   <b>M.S. Candidate · LLM Post-Training &amp; Agents</b><br>
