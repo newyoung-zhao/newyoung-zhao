@@ -1,44 +1,30 @@
-<h1 align="center">Hi 👋 I'm Young</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/nanjing-night.svg">
+  <img src="./assets/nanjing-day.svg" width="100%" alt="Xinyang Zhao (赵昕洋, Young) — Nanjing, China">
+</picture>
 
 <p align="center">
-  <b>M.S. Candidate · LLM Post-Training &amp; Agents</b><br>
-  Self-Evolving Agents · LLM-as-a-Judge · Multimodal Post-Training (VLM / VLA, World Models)
+  <a href="https://newyoung-zhao.github.io/"><strong>Website</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:zhaoxinyang@seu.edu.cn">Email</a> &nbsp; · &nbsp;
+  <a href="https://www.xiaohongshu.com/user/profile/5f54a72c000000000100481c">Xiaohongshu</a>
 </p>
 
-<p align="center">
-  <a href="https://newyoung-zhao.github.io"><img src="https://img.shields.io/badge/Homepage-newyoung--zhao.github.io-12365f?style=for-the-badge&logo=githubpages&logoColor=white"></a>
-  <a href="mailto:zhaoxinyang@seu.edu.cn"><img src="https://img.shields.io/badge/Email-zhaoxinyang@seu.edu.cn-2563eb?style=for-the-badge&logo=maildotru&logoColor=white"></a>
-  <a href="https://www.xiaohongshu.com/user/profile/5f54a72c000000000100481c"><img src="https://img.shields.io/badge/Xiaohongshu-ff2442?style=for-the-badge&logo=xiaohongshu&logoColor=white"></a>
-</p>
+I’m a master’s student at **Southeast University** working on **LLM post-training** and **multimodal learning**. My background is in transportation engineering.
 
----
+## Research interests
 
-### 🔬 Research Interests
+**Self-evolving agents.** When an agent solves a task on its second try, what should it remember for the next one? I study how agents turn feedback into strategies they can reuse. [Reading list in progress](https://github.com/newyoung-zhao/awesome-self-evolving-agents)
 
-I build **self-evolving LLM agents** that improve from real outcomes, study **outcome-anchored evaluation for
-LLM-as-a-Judge** (how an agent should induce and validate its own rubrics), and work on **multimodal
-post-training** (VLM / VLA, world models) for long-horizon video understanding.
+**Video understanding.** I study how models follow events across time and camera views. Can a model connect a traffic jam in one video to a slowdown filmed several blocks away minutes earlier?
 
-### 📄 Selected Publications &nbsp;<sub>(all first-authored)</sub>
+## First-author work
 
-- **Traffic-VLA: Temporally Grounded and Topology-Aware Post-Training for Multi-View Traffic Video** — *under review*, IEEE T-ITS 2027 (JCR Q1, CCF-B)
-- **Where Do Rubrics Come From? Outcome-Anchored Dimension Induction with Psychometric Validation for LLM-as-a-Judge** — *under review*, WSDM 2027 (CCF-B)
-- **CMAD: A Cooperative Multi-Agent Framework Leveraging Transformer-Contextual Q-Networks for Unsupervised Traffic Anomaly Detection** — *accepted*, TTRA 2026 (JCR Q2) · [code](https://github.com/newyoung-zhao/CMAD-anomaly-detection)
-- **Refined Hard-Shoulder Control Strategies for Expressway Interchange Hubs** — *accepted*, Highway 2025 (Peking Univ. Core)
+**CMAD · Detecting traffic anomalies without labels**<br>
+We trained agents to compare current traffic with historical patterns. A shared reward encourages them to monitor different parts of the road network. [Method overview](https://github.com/newyoung-zhao/CMAD-anomaly-detection)
 
-### 💼 Experience
+**Refined Hard-Shoulder Control Strategies for Expressway Interchange Hubs**<br>
+Accepted by *Highway* (2025).
 
-**Alibaba Taotian** · **vivo** · **Alibaba Amap** · **Huawei 2012 Labs** — large-model algorithm intern (2024 – 2026).
-<sub>Internship project details are confidential and available upon request.</sub>
+## Experience
 
-### 🛠 Skills &amp; Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,git,linux,docker,vscode,latex,bash&theme=light">
-</p>
-
-`SFT` · `DPO` · `RL` · `CoT Distillation` · `LLM-as-a-Judge` · `Rubric Induction` · `Multi-Agent RL` · `VLM / VLA` · `World Model (RSSM)` · `DML` · `ICC / BH-FDR`
-
----
-
-<p align="center"><sub>🌐 Full profile → <a href="https://newyoung-zhao.github.io">newyoung-zhao.github.io</a></sub></p>
+Across four internships, I worked on AI infrastructure, multimodal post-training and LLM agents. I use **Python** and **PyTorch** for my research.
