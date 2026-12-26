@@ -11,6 +11,14 @@
 
 I’m a master’s student at **Southeast University** working on **LLM post-training** and **multimodal learning**. My background is in transportation engineering.
 
+## Open source
+
+**[agent-trace-viz](https://github.com/newyoung-zhao/agent-trace-viz-oss)** · Python · MIT
+
+Why did the same answer cost more on the second run? I built this local debugger to trace an AI agent’s tool calls, replay a single model request and compare prompts, token use and estimated costs side by side.
+
+[Replay walkthrough](https://github.com/newyoung-zhao/agent-trace-viz-oss/blob/main/docs/replay.md) · [中文文档](https://github.com/newyoung-zhao/agent-trace-viz-oss/blob/main/README.zh-CN.md)
+
 ## Research interests
 
 **Self-evolving agents.** When an agent solves a task on its second try, what should it remember for the next one? I study how agents turn feedback into strategies they can reuse. [Reading list in progress](https://github.com/newyoung-zhao/awesome-self-evolving-agents)
