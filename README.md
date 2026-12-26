@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/sipailou-night.webp">
-  <img src="./assets/sipailou-day.webp" width="100%" alt="Xinyang Zhao (赵昕洋, Young) — Southeast University, Sipailou Campus, Nanjing">
+  <img src="./assets/sipailou-day.webp" width="100%" alt="young — Southeast University, Sipailou Campus, Nanjing">
 </picture>
 
 <p align="center">

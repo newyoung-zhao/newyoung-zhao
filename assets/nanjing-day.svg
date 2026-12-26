@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Xinyang Zhao · 赵昕洋 · Young</title>
+<title id="title">young</title>
 <desc id="desc">The river, mountains and double-deck bridge of Nanjing at sunset.</desc>
 <defs>
 <clipPath id="frame"><rect width="1200" height="300" rx="14"/></clipPath>
@@ -298,8 +298,5 @@
 <path d="M-14-5Q-3-4 0 0Q4-6 18-8Q6-5 0 4Q-4-2-14-5" fill="#173d52" transform="translate(657 86) scale(0.5)"/>
 <path d="M-14-5Q-3-4 0 0Q4-6 18-8Q6-5 0 4Q-4-2-14-5" fill="#173d52" transform="translate(1027 75) scale(0.45)"/>
 <rect x="0" y="0" width="1200" height="300" fill="url(#mist)" />
-<text x="60" y="151" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="85" letter-spacing="-2.6" fill="#13334b">Xinyang Zhao</text>
-<text x="66" y="212" fill="#365467" font-family="'Songti SC','Noto Serif CJK SC', SimSun, serif" font-weight="600" font-size="34" letter-spacing="6">赵昕洋</text>
-<path d="M207 201h56" stroke="#cc5135" stroke-width="2"/>
-<text x="287" y="211" font-size="27" font-weight="500" letter-spacing="5" font-family="'Avenir Next', 'Segoe UI', sans-serif" fill="#365467">YOUNG</text>
+<text x="60" y="151" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="85" letter-spacing="-2.6" fill="#13334b">young</text>
 </g></svg>
