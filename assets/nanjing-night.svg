@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">young</title>
+<title id="title">Young</title>
 <desc id="desc">The river, mountains and double-deck bridge of Nanjing at night.</desc>
 <defs>
 <clipPath id="frame"><rect width="1200" height="300" rx="14"/></clipPath>
@@ -432,5 +432,5 @@
 <path d="M712 250h11" fill="none" stroke="#ffd498" stroke-width="1.8" />
 <path d="M717 238v6" fill="none" stroke="#081b30" stroke-width="1.2" />
 <rect x="0" y="0" width="1200" height="300" fill="url(#mist)" />
-<text x="60" y="151" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="85" letter-spacing="-2.6" fill="#f0f6fc">young</text>
+<text x="60" y="151" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="85" letter-spacing="-2.6" fill="#f0f6fc">Young</text>
 </g></svg>
